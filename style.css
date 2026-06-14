@@ -1,0 +1,151 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+table {
+  border-collapse: collapse;
+  margin: 20px auto;
+}
+
+th,
+td {
+  border: 2px solid #333;
+  vertical-align: top;
+  position: relative;
+}
+
+/* 授業名 */
+.subject-input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: #dfefff;
+  font-weight: bold;
+  text-align: center;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+/* 課題入力 */
+.task-input {
+  width: calc(100% - 10px);
+  margin-top: 5px;
+  border: 1px solid #999;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* 日時入力 */
+.deadline-input {
+  width: calc(100% - 10px);
+  margin-top: 5px;
+  box-sizing: border-box;
+}
+
+/* Enter説明 */
+.enter-text {
+  font-size: 10px;
+  color: gray;
+  margin-top: 3px;
+}
+
+/* 課題一覧 */
+.cell {
+  margin-top: 10px;
+}
+
+/* 課題ボックス */
+.task {
+  background: #f3f3f3;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  margin: 5px;
+  padding: 5px;
+}
+
+/* 課題名 */
+.task-title {
+  font-weight: bold;
+  text-align: center;
+}
+
+/* 締切 */
+.task-deadline {
+  font-size: 11px;
+  color: #555;
+  margin-top: 3px;
+}
+
+/* 完了 */
+.done {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+button {
+  font-size: 10px;
+  margin-top: 5px;
+}
+
+/* 完了ボタン */
+.done-btn {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 3px 6px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* 削除ボタン */
+.delete-btn {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 3px 6px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* 締切5時間前 */
+.warning {
+  background-color: #ffb3b3;
+  border: 2px solid red;
+}
+
+/* 期限切れ */
+.expired {
+  background-color: #ddd;
+}
+
+/* 上の曜日 */
+thead th {
+  height: 40px;
+}
+
+/* 左の1限〜4限 */
+.period {
+  width: 50px;
+  height: 220px;
+}
+
+/* 左上の空白セル */
+thead th:first-child {
+  width: 50px;
+}
+
+/* 通常の課題セル */
+td {
+  width: 190px;
+  height: 240px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  width: 100%;
+}
+
+#timetable {
+  min-width: 900px;
+}
